@@ -15,7 +15,6 @@
         <assertj.version>3.25.3</assertj.version>
     </properties>
 
-
     <dependencies>
         <dependency>
             <groupId>org.junit.jupiter</groupId>
