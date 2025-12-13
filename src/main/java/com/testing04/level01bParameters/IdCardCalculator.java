@@ -12,7 +12,7 @@ public class IdCardCalculator {
 
     private void validateIdCardNumber(int idCardNumber) {
         if (idCardNumber < 0 || idCardNumber > 99_999_999) {
-            throw new IllegalArgumentException("Invalid Id card number: " + idCardNumber);
+            throw new IllegalArgumentException("Invalid Id Card number: " + idCardNumber);
         }
     }
 }

@@ -28,7 +28,7 @@ private final IdCardCalculator calculator = new IdCardCalculator();
     void calculationLetter_shouldThrowExceptionForInvalidNumbers() {
     assertThatThrownBy(() -> calculator.calculationLetter(-1))
             .isInstanceOf(IllegalArgumentException.class)
-            .hasMessageContaining("Invalid Id card number");
+            .hasMessageContaining("Invalid Id Card number");
 
     assertThatThrownBy(() -> calculator.calculationLetter(100_000_000))
             .isInstanceOf(IllegalArgumentException.class)
